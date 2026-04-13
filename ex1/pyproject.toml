@@ -1,0 +1,18 @@
+[project]
+name = "loading"
+version = "1.1.1"
+description = ""
+authors = [
+    {name = "msellami"}
+]
+requires-python = ">=3.10"
+dependencies = [
+    "pandas (>=2.3.3,<4.0.0)",
+    "numpy (>=2.2.6,<3.0.0)",
+    "matplotlib (>=3.10.8,<4.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
